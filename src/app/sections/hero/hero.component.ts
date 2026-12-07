@@ -26,7 +26,7 @@ export class HeroComponent implements OnInit, OnDestroy {
   readonly portrait = '/portfolio-assets/hero/arti-portrait.png';
   readonly logo = '/portfolio-assets/hero/logo.png';
 
-  readonly profession = 'Creative Designer';
+  readonly profession = 'Social Media Manager';
   displayedText = '';
 
   private typingTimer?: ReturnType<typeof setTimeout>;

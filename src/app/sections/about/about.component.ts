@@ -13,11 +13,11 @@ interface TimelineItem {
   templateUrl: './about.component.html',
   styleUrl: './about.component.scss'
 })
-export class AboutComponent implements AfterViewInit, OnDestroy{
+export class AboutComponent implements AfterViewInit, OnDestroy {
 
   private observer?: IntersectionObserver;
 
-  constructor(private elementRef: ElementRef<HTMLElement>) {}
+  constructor(private elementRef: ElementRef<HTMLElement>) { }
 
   ngAfterViewInit(): void {
     const section =
@@ -43,7 +43,7 @@ export class AboutComponent implements AfterViewInit, OnDestroy{
   }
 
   readonly introduction =
-    'I’m Arti Yadav, a Creative Designer with 2.5+ years of experience in branding, social media, packaging, print, and digital design. I create visually engaging designs that combine creativity, strategy, and clear communication.';
+    I'm Arti Yadav, a passionate Social Media Manager and Digital Marketing Professional with 2+ years of hands-on experience in managing social media platforms and building brand presence.
 
   readonly approach =
     'Creative thinking + Clean design + Brand consistency + Purpose-driven communication';
