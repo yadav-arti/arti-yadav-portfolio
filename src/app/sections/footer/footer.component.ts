@@ -12,10 +12,10 @@ import { CommonModule } from '@angular/common';
 export class FooterComponent {
   contact = {
     name: 'Arti Yadav',
-    role: 'Creative Designer',
+    role: 'Social Media Manager',
     heading: "Let's create something beautiful and meaningful.",
     description:
-      "I'm passionate about crafting thoughtful visual identities and engaging digital experiences. Whether you need a creative designer for branding, UI/UX design, or digital content, I'd love to collaborate and bring your ideas to life.",
+      "I'm passionate about crafting thoughtful visual identities and engaging digital experiences. Whether you need a creative designer or Social Media Manager for branding, UI/UX design, or digital content, I'd love to collaborate and bring your ideas to life.",
     email: 'aartiy5057145@gmail.com',
     phone: '+91-9286191956',
     phoneLink: '+919286191956',
