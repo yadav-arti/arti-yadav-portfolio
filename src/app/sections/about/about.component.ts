@@ -43,7 +43,7 @@ export class AboutComponent implements AfterViewInit, OnDestroy {
   }
 
   readonly introduction =
-    I'm Arti Yadav, a passionate Social Media Manager and Digital Marketing Professional with 2+ years of hands-on experience in managing social media platforms and building brand presence.
+    `I'm Arti Yadav, a passionate Social Media Manager and Digital Marketing Professional with 2.5+ years of hands-on experience in managing social media platforms and building brand presence.`;
 
   readonly approach =
     'Creative thinking + Clean design + Brand consistency + Purpose-driven communication';
